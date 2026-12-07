@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concatenacion</title>
+</head>
+<body>
+    <script>
+        let nombre = 'Juan';
+        let apellido = 'Perez';
+        // se puede concatenar usando el "+", texto, variables, constantes y demas.
+        document.write(nombre+' '+apellido);
+        document.write('<br>');
+        document.write('Nombre: '+nombre+ ' ' +apellido);
+        document.write('<br>');
+        // y tambien se puede usar el "concat", al momento declarar una varible, para concatenar dos varibles, con el detalle de que no se puede crear un espacio entre ellas.
+        let persona = nombre.concat(apellido);
+        document.write(persona);
+
+        document.write('<br>');
+        let precio = 500.55;
+
+        document.write('El precio es: '+ precio);
+        document.write('<br>');
+
+        // Con la "," tambien se puede concatenar de igual forma como se haria con el "+"
+        document.write('El precio es: ', precio);
+
+    </script>
+</body>
+</html>

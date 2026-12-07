@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores matemáticos</title>
+</head>
+<body>
+    <h1>Operadores aritméticos</h1>
+    <h2>Realizar operaciones en base a dos digitos</h2>
+    <script>
+        let a,b,sum,res,mult,div,mod,pote;
+
+        // parseInt=convertir el dato ingresado, a un entero;
+        a = parseInt(prompt('INGRESE UN DIGITO'));
+        b = parseInt(prompt('INGRESE OTRO DIGITO'));
+        //suma
+        sum = a + b;
+        //resta
+        res = a - b;
+        //multiplicacion
+        mult = a * b;
+        //division
+        div = a / b;
+        //residuo
+        mod = a % b;
+        //potencia
+        pote = a ** b;
+
+        document.write('RESULTADOS DE LAS OPERACIONES:');
+        document.write('<br>');
+        document.write('');
+        document.write('<br>');
+        document.write('LA SUMA DE '+ a +' + '+ b +' = ' + sum);
+        document.write('<br>');
+        document.write('LA RESTA DE '+ a +' - '+ b +' = ' + res);
+        document.write('<br>');
+        document.write('LA MULTIPLICACIÓN DE '+ a +' x '+ b +' = ' + mult);
+        document.write('<br>');
+        document.write('LA DIVISIÓN DE '+ a +' / '+ b +' = ' + div);
+        document.write('<br>');
+        document.write('EL RESTO DE '+ a +' % '+ b +' = ' + mod);
+        document.write('<br>');
+        document.write('LA POTENCIA DE '+ a +' ^ '+ b +' = ' + pote);
+        document.write('<br>');
+    </script>   
+</body>
+</html>

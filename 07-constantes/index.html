@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constantes</title>
+</head>
+<body>
+    <h1>Constantes</h1>
+
+    <script>
+        // Las constantes almacenan datos de igual forma que las variables, pero la differencia radica en que en la primera, su dato no varia en ningun momento en el codigo, no puede ser modificado. A diferencia de las variables, donde su valor si llega a variar en todo momento.
+
+        // como se puede observar usando variables su contenido puede variar en cualquier momento en el codigo.
+        document.write('USO DE LAS VARIABLES');
+        document.write('<br>');
+
+        let precio = 200;
+
+        document.write('El precio es: '+ precio);
+        document.write('<br>');
+
+        precio = 300;
+        document.write('El precio es: '+ precio);     
+
+        // Ahora usando constantes todo se mantiene igual, indiferentemente de que se intente cambiar
+
+        const precio2 = 200;
+        document.write('<br>');
+        document.write('USO DE LAS CONSTANTES');
+        document.write('<br>');
+        document.write('El precio es: '+ precio2);
+        document.write('<br>');
+
+        // No aparece en pantalla en texto, por lo que la constante no puede modificarse
+        precio2 = 300;
+        document.write('El precio es: '+ precio2);  
+
+    </script>
+</body>
+</html>
