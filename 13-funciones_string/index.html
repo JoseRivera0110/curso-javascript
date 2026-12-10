@@ -8,8 +8,33 @@
 <body>
     <script>
         let palabra = 'Hola';
-        document.write('la palabra es:  ', palabra);
+        document.write('La palabra es:  ', palabra);
         document.write('<br>');
+
+        //ver el tamaño de un texto, usando .length
+        document.write('Cantidad de letras que tiene "', palabra, '" es = ', palabra.length);
+        document.write('<br>');
+
+        //Ver caracteres especificos en un texto, usando .slice
+        document.write('Primeras 2 letras que tiene "', palabra, '" son = ', palabra.slice(0,2));
+        document.write('<br>'); 
+        
+        //Ver caracteres especificos en un texto, usando .substring
+        document.write('Primeras 3 letras que tiene "', palabra, '" es = ', palabra.substring(0,3));
+        document.write('<br>');  
+        
+        //Remplazar valores de un texto
+        let saludo = 'Palabras a remplazar';
+        document.write(saludo);
+        document.write('<br>'); 
+        saludo = saludo.replace('a remplazar', 'remplazadas');
+        document.write(saludo);
+        document.write('<br>');       
+        
+        //escribir en mayusculas
+        document.write('La palabra ', palabra ,' en mayuscula');
+        document.write('<br>'); 
+
     </script>
 </body>
 </html>
