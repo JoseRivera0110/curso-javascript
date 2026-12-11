@@ -32,8 +32,32 @@
         document.write('<br>');       
         
         //escribir en mayusculas
-        document.write('La palabra ', palabra ,' en mayuscula');
+        document.write('La palabra "', palabra ,'"" en mayuscula seria = ', palabra.toUpperCase());
         document.write('<br>'); 
+        //escribir en minusculas
+        document.write('La palabra "', palabra ,'"" en minusculas seria = ', palabra.toLowerCase());
+        document.write('<br>'); 
+        //unir texto
+        let despedida = 'Adios y ';
+        document.write('La union entre las palabras es = ', despedida.concat(palabra));
+        document.write('<br>');
+        //acortar espacios
+        let palabra2 = '      espacio       ';
+        document.write(palabra2);
+        document.write('<br>');
+        //espacios del lado izquierdo
+        document.write(palabra2.trimStart()); 
+        document.write('<br>');      
+        //espacios del lado derecho
+        document.write(palabra2.trimEnd());
+        document.write('<br>');
+        //espacios de ambos lados
+        document.write(palabra2.trim()); 
+        document.write('<br>');
+        
+        //Mostrar una parte del texto
+        document.write(palabra2.split('cio')); 
+        document.write('<br>');
 
     </script>
 </body>
