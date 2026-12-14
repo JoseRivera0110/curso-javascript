@@ -12,10 +12,10 @@ while (vueltas <= 10) {
 document.write('<br>');
 document.write('<br>');
 
-let cont = 1, num, suma;
+let cont = 1, num, suma = 0;
 
-while (cont !== 4) {
-    num = parseInt(prompt('INGRESA UN VALOR ENTERO'));
+while (cont <= 3) {
+    num = parseInt(prompt('INGRESA UN VALOR ENTERO '+cont+' DE 3'));
     suma = suma + num;
     cont++;
 }
