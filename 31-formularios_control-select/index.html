@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario control select</title>
+</head>
+<body>
+    <form>
+        <h2>Colores de semaforo</h2>
+        <p>
+            <select name="select" id="select" onchange="semaforo()">
+                <option value="PUEDE AVANZAR">VERDE</option>
+                <option value="PREVENCIÓN PARA DETENERSE">AMARILLO</option>
+                <option value="DETENERSE">ROJO</option>
+            </select>
+        </p>
+        <h3>Indice:</h3>
+        <input type="text" id="text" readonly>
+        <h3>Colores:</h3>
+        <input type="text" id="text1" readonly>
+        <h3>Indicación:</h3>
+        <input type="text" id="text2" size="28" readonly>
+    </form>
+
+    <script>
+        function semaforo(){
+            let seleccion = document.getElementById('select');
+
+            document.getElementById('text').value = seleccion.selectedIndex;
+            document.getElementById('text1').value = seleccion.options[seleccion.selectedIndex].text;
+            document.getElementById('text2').value = seleccion.options[seleccion.selectedIndex].value;
+        }
+    </script>
+</body>
+</html>
