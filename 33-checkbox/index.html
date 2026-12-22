@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkbox</title> 
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+    <h4>Lenguajes de programación</h4>
+    <form>
+        <input type="checkbox" name="check" id="check">
+        <label for="check">Java</label>
+        <input type="checkbox" name="check" id="check1">
+        <label for="check1">PHP</label>
+        <input type="checkbox" name="check" id="check2">
+        <label for="check2">C#</label>
+        <input type="checkbox" name="check" id="check3">
+        <label for="check3">C++</label>
+        <input type="checkbox" name="check" id="check4">
+        <label for="check4">JavaScript</label>
+        <input type="button" value="Confirmar" onclick="confirmar()">
+    </form>
+    <script>
+        function confirmar(){
+            let cont = 0;
+
+            if (document.getElementById('check').checked){
+                cont++;
+            }
+            if (document.getElementById('check1').checked) {
+                cont++;
+            } 
+            if (document.getElementById('check2').checked) {
+                cont++;
+            }
+            if (document.getElementById('check3').checked) {
+                cont++;
+            }
+            if (document.getElementById('check4').checked) {
+                cont++;
+            } 
+               
+            switch (cont) {
+                case 0:
+                    swal('No conoces ningún lenguaje');
+                    break;
+                case 1:
+                    swal('Conoces '+ cont +' lenguaje');
+                    break;
+                        
+                default:
+                    swal('Conoces '+ cont +' lenguajes');
+                    break;
+            }
+        }
+    </script>
+</body>
+</html>
