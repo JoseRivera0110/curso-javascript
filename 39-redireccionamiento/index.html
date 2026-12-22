@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redireccionamiento</title>
+</head>
+<body>
+    <h4>Viajar entre paginas</h4>
+    <input type="button" value="Ir a Wikipedia" onclick="wiki()">
+    <input type="button" value="Ir a Facebook" onclick="face()">
+    <input type="button" value="Ir a Youtube" onclick="you()">
+    <script>
+        function wiki(){
+            if (window.confirm('¿Desea ir a Wikipedia?')) {
+                window.location = 'https://www.wikipedia.com';
+            }
+        }
+        function face(){
+            if (window.confirm('¿Desea ir a Facebook?')) {
+                window.location = 'https://www.facebook.com';
+            }
+        }
+        function you(){
+            if (window.confirm('¿Desea ir a Youtube?')) {
+                window.location = 'https://www.youtube.com';
+            }
+        }
+    </script>    
+</body>
+</html>

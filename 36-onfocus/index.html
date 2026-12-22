@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onfocus</title>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+    <h1>Uso del onfocus</h1>
+    <form>
+        <input type="text" id="text" onfocus="borrar(this)" value="Presiona para borrar el texto">
+        <button type="button" onclick="validar()">Enviar</button>
+    </form>
+    <script>
+        function borrar(texto){
+            texto.value = '';
+        }
+
+        function validar() {
+            swal('Datos confirmados');
+        }
+    </script>
+</body>
+</html>

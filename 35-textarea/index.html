@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Textarea nodejs</title>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+    <h1>Como modificar un textarea</h1>
+    <form>
+        <textarea name="comments" id="comments" rows="10" cols="40"></textarea>
+        <br>
+        <button type="button" onclick="cantidad()">Enviar</button>
+    </form>
+    <script>
+        let box = document.getElementById('comments');
+        // poner un tamaño de textarea estatico
+        box.style.resize = 'none';
+
+        function cantidad(){
+            if (document.getElementById('comments').value.length < 1 || document.getElementById('comments').value.length > 100) {
+                if(document.getElementById('comments').value.length < 1){
+                    swal('No escribiste nada');
+                } else {
+                    swal('Tienes demasiado texto');
+                }                
+            } else {
+                swal('Bien hecho');
+            }
+
+        }
+    </script>
+</body>
+</html>

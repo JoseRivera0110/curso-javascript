@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open-Confirmar</title>
+</head>
+<body>
+    <h3>Acciones en página</h3>
+    <form>
+        <label>Presiona para abrir una página nueva</label>
+        <input type="button" value="Abrir" onclick="pagina()">
+        <br>
+        <br>
+        <label>Presiona para abrir una ventana nueva</label>
+        <input type="button" value="Abrir" onclick="ventana()">
+        <br>
+        <br>  
+        <label>Presiona para salir de la página</label>
+        <input type="button" value="Salir" onclick="salir()"> 
+    </form>
+    <script>
+        function pagina() {
+            let pagina = open();
+
+            pagina.document.write('Soy una nueva página');
+        }
+        function ventana(){
+            let ventana = open('','','width=900, height=400');
+            
+            ventana.document.write('Soy una nueva ventana');
+        }
+        function salir(){
+            window.close();
+        }
+    </script>
+</body>
+</html>

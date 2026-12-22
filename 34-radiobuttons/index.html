@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiobuttons</title>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+    <h4>Selecciones disponibilidad de horario</h4>
+    <form>
+        <input type="radio" name="horario" id="morning">
+        <label for="morning">Mañana</label>
+        <br>
+        <input type="radio" name="horario" id="afternoon">
+        <label for="afternoon">Tarde</label>
+        <br>
+        <input type="radio" name="horario" id="night">
+        <label for="night">Noche</label>
+        <br>
+        <br>
+        <button type="button" onclick="confirmar()">Confirmar</button>
+    </form>
+    <script>
+
+        function confirmar(){
+            if (document.getElementById('morning').checked) {
+                swal('Horario de 6AM a 12PM');
+            } else{
+                if (document.getElementById('afternoon').checked) {
+                swal('Horario de 12PM A 6PM');
+                } else {
+                    if (document.getElementById('night').checked) {
+                        swal('Horario de 6PM a 12AM');            
+                    } else {
+                        swal('No has seleccionado nada');  
+                    }
+                }
+            }
+ 
+        }
+    </script>
+</body>
+</html>

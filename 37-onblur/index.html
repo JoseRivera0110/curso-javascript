@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnBlur</title>
+</head>
+<body>
+    <h1>Uso de OnBlur</h1>
+    <form>
+        <input type="text" id="ejemplo" value="Escribe algo aqui" onfocus="foco(this)" onblur="click_afuera(this)">
+        <br>
+        <br>
+        <input type="text" id="ejemplo1" value="Escribe otra cosa aqui" onfocus="foco(this)" onblur="click_afuera(this)">
+        <br>
+        <br>
+        <input type="button" value="Enviar datos" onclick="validar()">
+    </form>
+    <script>
+        function foco(borrar){
+            borrar.value = '';
+        }
+
+        function click_afuera(click){
+            if (click.value == '') {
+                click.style.border = '2px solid red';
+                alert('Debe completar el campo')
+            } else {
+                click.style.border = '2px solid green';
+            }
+        }
+        function validar(){
+            if (document.getElementById('ejemplo').value == '' || document.getElementById('ejemplo1').value == '') {
+                alert('Debe completar todos los campos');
+            } else {
+                alert('Bienvenido');
+            }
+        }
+    </script>
+</body>
+</html>
